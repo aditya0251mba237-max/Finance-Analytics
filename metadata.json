@@ -1,0 +1,6 @@
+{
+  "name": "TalentTrack",
+  "description": "Simulated recruit-to-hire CRM prototype modelled on enterprise recruiting workflows with stage paths, Kanban pipelines, approvals, and live analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
